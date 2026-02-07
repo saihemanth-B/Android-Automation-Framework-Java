@@ -1,0 +1,23 @@
+package java_tutorials;
+
+import java.util.*;
+
+public class conditions {
+
+	public static void main(String[] args) {
+		
+		int n;
+		
+		Scanner obj = new Scanner(System.in);
+		
+		System.out.println("enter a number  : ");
+		n=obj.nextInt();
+		
+		System.out.println("enter a number  : "+n);
+		
+		
+		
+
+	}
+
+}

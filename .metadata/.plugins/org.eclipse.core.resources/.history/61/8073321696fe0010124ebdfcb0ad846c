@@ -1,0 +1,13 @@
+package Appium_Automation_Testng.Learn_Appium_Automation;
+
+/**
+ * Hello world!
+ *
+ */
+public class App 
+{
+    public static void main( String[] args )
+    {
+        System.out.println( "Hello World!" );
+    }
+}

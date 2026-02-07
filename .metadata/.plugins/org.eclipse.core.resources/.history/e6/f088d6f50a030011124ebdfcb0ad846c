@@ -1,0 +1,18 @@
+package java_tutorials;
+
+public class var_datatypes {
+
+	public static void main(String[] args) {
+		
+		int n =10;  //n is variable  , int float string all are data types 
+		int m =20;
+		String s= "kumar";
+		Float f=3.5f;
+		
+		System.out.println("all variables are "+n +"\n"+m+"\n"+s+"\n"+f);
+		
+		
+
+	}
+
+}
